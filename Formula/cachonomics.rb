@@ -3,8 +3,8 @@ class Cachonomics < Formula
 
   desc "Prompt-cache forensics for coding-agent transcripts, with CI cost gates"
   homepage "https://github.com/Rantax-Shavesh/cachonomics"
-  url "https://files.pythonhosted.org/packages/be/0f/c634e686d08c3166f15c63e5d6803c7fc6b2913395f4b4abdca4f8bdd26b/cachonomics-0.6.8.tar.gz"
-  sha256 "435f5d768228658576b397142b6214398335a3d1290e80df2380e440a62f8db1"
+  url "https://files.pythonhosted.org/packages/67/e3/5210a1615a7a63d53b12117fd3ca61b1b8594d2fdafedd3a95d41df6f19f/cachonomics-0.6.9.tar.gz"
+  sha256 "e7ea24b3a9dca5b4e05963cb84e1fe84ae7916643769dd9304c167eab8a3e69d"
   license "MIT"
 
   depends_on "python@3.13"
